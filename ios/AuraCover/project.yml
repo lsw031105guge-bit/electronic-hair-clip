@@ -1,0 +1,27 @@
+name: AuraCover
+options:
+  bundleIdPrefix: com.aura.earring
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    DEVELOPMENT_TEAM: ""
+targets:
+  AuraCover:
+    type: application
+    platform: iOS
+    sources:
+      - AuraCover
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aura.earring.cover
+        PRODUCT_NAME: AURA Cover
+    info:
+      path: AuraCover/Info.plist
+      properties:
+        CFBundleDisplayName: AURA Cover
+        NSBluetoothAlwaysUsageDescription: AURA Cover connects to the earring to deliver album artwork.
+        UIBackgroundModes:
+          - bluetooth-central
+        UILaunchScreen: {}
